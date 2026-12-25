@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>学園ダンジョンの王位ゆずります。静かな昼寝場所ください。｜人物と世界</title>
+<meta name="description" content="ダンジョンのいちばん奥の椅子で寝てたら、王になった。攻めてきたやつまで寝かしつけて、なぜか、うちの子に。小説の人物と世界の紹介。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="学園ダンジョンの王位ゆずります。静かな昼寝場所ください。｜人物と世界">
+<meta property="og:description" content="ダンジョンのいちばん奥の椅子で寝てたら、王になった。攻めてきたやつまで寝かしつけて、なぜか、うちの子に。小説の人物と世界の紹介。">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://mgeng.github.io/gakuen-dungeon/">
+<meta property="og:image" content="https://mgeng.github.io/gakuen-dungeon/img/card.jpg">
+<link rel="canonical" href="https://mgeng.github.io/gakuen-dungeon/">
+<style>
+@font-face{font-family:Dela;src:url(fonts/dela.woff2)}
+@font-face{font-family:Zen;src:url(fonts/zen700.woff2);font-weight:700}
+*{box-sizing:border-box}
+:root{--ink:#211831;--yellow:#ffdf39;--red:#d92339;--big:Dela,"Yu Gothic",sans-serif}
+body{margin:0;color:var(--ink);background:var(--ink);font:700 18px/1.65 Zen,"Yu Gothic",sans-serif;overflow-wrap:anywhere}
+button,a{color:inherit;cursor:pointer;font:inherit;text-decoration:none;touch-action:manipulation}
+button{border:none;background:none;padding:0}
+button:hover,a:hover{filter:brightness(1.11)}
+:focus-visible{outline:4px solid #10cdf4;outline-offset:2px}
+header,nav,header a,.go,.row,.faces,.name,.floor,.school{display:flex;align-items:center}
+header{height:62px;justify-content:space-between;padding:0 5%;color:white;border-bottom:4px solid var(--ink);font:20px var(--big)}
+header img{width:45px;transform:rotate(-12deg);margin-right:6px}
+nav{gap:26px;font:700 15px Zen,sans-serif}
+nav a:before{content:"◆";color:var(--yellow);font-size:11px;margin-right:7px}
+nav a:hover{color:var(--yellow)}
+main{overflow:hidden}
+.stage{position:relative;height:clamp(480px,calc(100svh - 226px),720px);background:radial-gradient(#f08c2944 1.4px,transparent 1.7px) 0 0/7px 7px,repeating-conic-gradient(from 5deg at 46% 58%,transparent 0 9deg,#fff59d66 9deg 18deg),linear-gradient(120deg,#ffbb23,#ffed50 40%,#ffaf13);isolation:isolate}
+.art{position:absolute;inset:0 0 0 43%;width:57%;height:100%;clip-path:polygon(12% 0,100% 0,100% 100%,0 100%);background:var(--ink)}
+.art img{height:100%;width:100%;object-fit:cover;object-position:50% 28%;display:block;clip-path:polygon(13.2% 0,100% 0,100% 100%,1.2% 100%)}
+.art:focus-visible{outline:none;filter:brightness(1.15)}
+.copy{position:relative;width:48%;height:100%;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-4deg);pointer-events:none}
+.copy>div{width:100%;pointer-events:auto}
+.tag{display:inline-block;background:var(--ink);color:#fff;padding:4px 1em;font:clamp(14px,1.4vw,23px) var(--big);transform:skew(-9deg);letter-spacing:.05em}
+.tag b{color:var(--yellow)}
+h1,h2,h3,p{margin:0}
+h1{font:clamp(42px,min(5.7vw,10svh),94px)/1.21 var(--big);letter-spacing:-.065em;margin:12px 0 22px}
+h1 span{display:block;paint-order:stroke fill;-webkit-text-stroke:.12em white;text-shadow:.02em .1em white,.065em .16em var(--ink);white-space:nowrap}
+h1 span:last-child{color:var(--red);font-size:1.02em}
+.copy p{font-size:clamp(16px,1.42vw,24px);line-height:1.55;margin:16px auto;width:88%}
+.go{margin:auto;justify-content:center;gap:12px;background:linear-gradient(#fb4350,#ce0a2a);color:white;border:4px solid var(--ink);box-shadow:inset 0 3px #ff9797,0 6px var(--ink);border-radius:13px;padding:.36em 1.35em;font:clamp(21px,2vw,34px) var(--big);text-shadow:2px 2px #8d1126}
+.go:before{content:"▶";color:var(--yellow);font-size:.8em}
+.go:active,.faces button:active{translate:0 4px}
+.name{position:absolute;bottom:6%;right:4%;color:white;transform:rotate(-4deg);background:var(--ink);box-shadow:5px 5px var(--yellow);padding:6px 18px;gap:14px;font:clamp(20px,2.2vw,38px) var(--big);pointer-events:none}
+.name small{font:700 15px Zen,sans-serif;color:var(--yellow)}
+rt{font:700 .43em Zen,sans-serif}
+.zz{position:absolute;right:5%;top:7%;font:bold clamp(36px,5vw,80px)/1 Georgia;color:white;text-shadow:3px 4px var(--ink);transform:rotate(16deg);animation:float 2.3s infinite alternate ease-in-out;pointer-events:none}
+.zz sub{font-size:.7em}.zz sub sub{font-size:.65em}
+@keyframes float{to{translate:0 -14px;rotate:-10deg}}
+.roster{position:relative;background:repeating-linear-gradient(-55deg,#ffffff05 0 4px,transparent 4px 10px),#281c39;border-block:6px solid #150e21;color:white;text-align:center;padding:22px 0 19px}
+.row{justify-content:center;gap:2vw}
+.row strong{font:clamp(15px,1.7vw,30px)/1.35 var(--big);transform:rotate(-6deg)}
+.row em{color:var(--yellow);font-style:normal}
+.faces{gap:1vw}
+.faces button{position:relative;width:clamp(60px,7.2vw,118px);aspect-ratio:1;border:3px solid #fff;transform:skew(-6deg);box-shadow:4px 5px #0d0816;background-size:cover}
+.faces button:hover{translate:0 -5px}
+.faces button[aria-pressed=true]{border-color:var(--yellow);outline:3px solid #ff8420;translate:0 -4px}
+.faces button[aria-pressed=true]:after{content:"▼";position:absolute;top:-27px;left:0;right:0;color:var(--yellow);font-size:20px;text-shadow:1px 2px #111}
+.faces button.done:before{content:'Z';position:absolute;right:-3px;top:-11px;color:white;font:bold 25px Georgia;text-shadow:2px 2px #211831}
+.quote{font:clamp(24px,2.7vw,50px)/1.5 var(--big);margin:20px auto;width:86%;text-wrap:balance}
+.pop{position:absolute;bottom:22%;right:4%;background:white;max-width:45%;padding:16px 22px;box-shadow:4px 5px var(--ink);border:4px solid;border-radius:45% 40% 32% 37%/22% 32% 35% 26%;font:clamp(18px,1.7vw,30px)/1.45 var(--big);transform:rotate(3deg);pointer-events:none;text-align:center}
+.pop img{width:64px;height:64px;object-fit:cover;border-radius:50%;vertical-align:middle;margin-right:8px;border:3px solid}
+.pop:empty,.zz[hidden]{display:none}
+@keyframes pop{from{scale:.6;rotate:9deg}}
+.pop,.enter{animation:pop .2s}
+.board{padding:60px 3% 80px;background:radial-gradient(ellipse at top,#295e52,#103137);color:#fff9dd;border-block:12px ridge #a76037;text-align:center}
+h2{font:clamp(28px,4vw,68px)/1.35 var(--big);transform:rotate(-3deg);text-shadow:3px 4px #171529}
+.board h2{color:#ffea77;text-decoration:wavy underline #ffe5ba 2px;text-underline-offset:9px;margin-bottom:38px}
+.desk{max-width:1060px;margin:auto;display:grid;grid-template-columns:47% 51%;gap:2%}
+.notice{background:repeating-linear-gradient(#fffdf0 0 33px,#a6c9df 34px);color:var(--ink);padding:34px 6% 24px;box-shadow:6px 9px #0005;transform:rotate(2deg);position:relative;line-height:34px;align-self:center}
+.notice:before{content:'';background:#e6c485ce;position:absolute;top:-14px;width:110px;height:32px;left:36%;transform:rotate(-9deg)}
+h3{font:26px var(--big)}
+.notice img{width:110px}
+.notice b{color:#ce2137}
+.notice button,.floor button,.school{font:20px var(--big);background:#ffde45;padding:7px 15px;box-shadow:3px 4px var(--ink);color:var(--ink);transform:rotate(-3deg);margin:12px auto}
+.notice button:before,.floor button:before{content:"▶ "}
+#slip{margin-top:12px;font-size:16px;line-height:1.5}
+.schools{padding-top:15px;align-self:center}
+.school{gap:6px;background:none;color:white;box-shadow:none;border-bottom:2px dashed #fff6;margin:0 auto;padding:6px}
+.school img{width:53px}
+.school[aria-pressed=true]{color:#ffeb63;border-color:currentColor}
+.schools>div{display:flex;flex-wrap:wrap;justify-content:center;margin:18px auto}
+#rumor{background:#fff4ac;color:#212139;padding:20px;transform:rotate(-3deg);box-shadow:4px 4px #0004;margin:24px auto;width:90%;min-height:115px}
+.floor{position:relative;background:#120b12;justify-content:center}
+
+.sign{width:360px;position:relative;right:180px;background:#512b25;color:#ffebbc;text-align:center;border:6px ridge #c78048;padding:16px;transform:rotate(-3deg);box-shadow:4px 6px #0004}
+.sign p{font-size:16px}
+.sign button{font-size:16px}
+#underground h2{background:#26172b;color:white;text-align:center;padding:24px;transform:none}
+.end{text-align:center;color:white;background:#0d070c;padding:80px 12px 35px}
+.end p{margin:30px auto 70px}
+.end img{width:min(87%,580px);border:4px solid white;transform:rotate(-2deg)}
+.end a{display:block;color:#ffdf39;margin:30px auto}
+@media(max-width:800px){
+header{height:48px;padding:0 3%;font-size:16px}header img{width:30px}nav{gap:10px;font-size:13px}nav a:before{display:none}
+.stage{height:auto}
+.art{position:relative;display:block;inset:auto;width:100%;height:min(74vw,420px);clip-path:polygon(0 0,100% 0,100% 92%,0 100%)}
+.art img{clip-path:polygon(0 0,100% 0,100% 90%,0 98%)}
+.copy{width:100%;height:310px;top:-6px}
+h1{font-size:clamp(37px,10.6vw,52px);margin:9px 0 14px}
+.copy p{font-size:15px;margin:12px auto}
+.name{bottom:auto;top:min(56vw,323px);font-size:19px;padding:4px 10px;gap:6px}
+.name small{font-size:12px}
+.pop{bottom:auto;top:min(32vw,170px);max-width:92%;font-size:16px;padding:10px}
+.pop img{width:45px;height:45px}
+.row{display:block}.row strong{display:block;transform:none;margin-bottom:18px}.row br{display:none}
+.roster{padding:8px 0 12px}
+.faces{justify-content:center;flex-wrap:wrap;width:min(95%,490px);margin:auto;gap:8px}
+.faces button{width:17%;border-width:2px}
+.faces button[aria-pressed=true]:after{top:-17px;font-size:14px}
+.desk{display:block}.board{padding:42px 5%}.notice{font-size:16px}.school{font-size:16px;padding:3px}.school img{width:32px}
+.schools{margin-top:20px}
+
+.sign{width:56%;right:19%;padding:10px 5px}.sign p{font-size:14px}h3{font-size:21px}.sign button{padding:6px;font-size:14px;margin:6px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.pop{font-family:Zen,"Yu Gothic",sans-serif;font-weight:bold}
+.board h2{line-height:1.6}
+#lose{width:90px;transform:rotate(14deg);position:absolute;right:-3%;top:-24px}
+#lose:hover{rotate:-10deg}
+.schools{position:relative}
+#lose span{display:block;font-size:14px;color:#ffe973;margin-top:-16px}
+#lose.stuck{transform:rotate(-18deg);right:0;top:55%;z-index:1}
+#rumor{padding-right:64px}
+.stage.asleep .art{filter:brightness(.38)}
+.stage.asleep .zz{font-size:10vw;top:20%}
+.stage.asleep .pop{color:white;background:var(--ink);box-shadow:none}
+@media(max-width:800px){
+.pop{top:6px;right:2%;max-width:96%;font-size:15px;padding:6px 12px;transform:rotate(-1deg);border-radius:20px}
+.pop img{width:36px;height:36px}
+.name{font-size:clamp(15px,4.65vw,21px)}
+#lose{width:67px;right:-4%;top:-40px}
+#lose.stuck{top:60%}
+
+.sign{right:21%;width:54%}
+.stage.asleep .zz{top:14%;font-size:15vw}
+}
+.stage.guest .quote{word-break:keep-all;overflow-wrap:anywhere}
+.stage.guest .tag{display:none}
+#lose span{background:#241b31;padding:2px 6px;width:fit-content;margin:-12px auto 0;position:relative}
+#lose:not(.stuck){top:-52px}
+#rumor{min-height:130px}
+@media(max-width:800px){#lose:not(.stuck){top:-35px;right:-5%}.schools h3{font-size:19px}}
+@media(min-width:801px){.stage{min-height:36vw}.name{font-size:min(2.2vw,38px)}}
+@media(min-width:801px){
+ .pop{bottom:24%}
+ .stage[data-person="trude"] .pop,.stage[data-person="tokichiro"] .pop{top:3%;bottom:auto}
+ .stage[data-person="hiruma"] .pop{max-width:21%;right:2%;padding:12px}
+ .stage[data-person="hiruma"] .pop img{display:block;margin:0 auto 5px}
+}
+@media(max-width:800px){
+ .stage[data-person="iwai"] .pop,.stage[data-person="ushiotoko"] .pop{top:min(32vw,172px)}
+}
+#lose img{display:block;width:100%}
+#lose b{position:absolute;inset:16% 0 auto;color:var(--ink);font:clamp(18px,2vw,25px) var(--big)}
+#lose span{margin:-5px auto 0}
+#underground{background:#120b12}
+.scene{position:absolute;inset:0;overflow:hidden}
+.scene>img:first-child{display:block;width:100%;height:100%;object-fit:cover;object-position:69% center}
+.floor{height:max(345px,33.333333vw)}
+.floor .sign{right:24%;width:min(40%,360px)}
+.roof .scene{mask-image:linear-gradient(black 91%,transparent)}
+.hall .scene,.throne .scene{mask-image:linear-gradient(transparent,black 8%,black 92%,transparent)}
+.abyss .scene{mask-image:linear-gradient(#000c,black 6%,black 85%,transparent)}
+.abyss{background:linear-gradient(#120b12,#0d070c)}
+.bull{position:absolute;height:80%;left:71%;bottom:9%;transform:translateX(calc(-50% + var(--step,0)*19%));filter:drop-shadow(3px 6px 5px #180909aa)}
+@media(max-width:800px){
+ .floor:not(.hall){height:auto;display:block;padding-bottom:22px}
+ .floor:not(.hall) .scene{position:relative;height:min(92vw,400px)}
+ .floor:not(.hall) .sign{right:auto;margin:-6px auto 0;width:min(88%,390px)}
+ .roof .scene>img:first-child{object-position:81% center}
+ .throne .scene>img:first-child{object-position:82% center}
+ .abyss .scene>img:first-child{object-position:72% center}
+ .hall{height:clamp(304px,85vw,420px)}
+ .hall .sign{width:49%;right:22%}
+ .bull{height:min(76%,65vw);left:75%;bottom:11%}
+}
+@media(min-width:801px){
+ .hall button{margin-inline:5px}
+ .sign p{text-wrap:balance}
+ .abyss .scene>img:first-child{object-position:50% center}
+}
+/* 作品へのリンクは、どこまでおりても上に出ている */
+header{position:sticky;top:0;z-index:9;background:var(--ink)}
+#board,#underground{scroll-margin-top:58px}
+nav .yomu{background:linear-gradient(#fb4350,#ce0a2a);border:3px solid #fff;border-radius:10px;padding:5px 16px;font:18px/1.3 var(--big);white-space:nowrap}
+nav .yomu:before{content:none}nav .yomu:hover{color:#fff}
+.pop{text-wrap:balance}
+.dai{font:clamp(20px,2.3vw,32px)/1.6 var(--big)}
+.dai span{display:inline-block}
+.dai small{display:block;font-size:.72em;margin:6px 0 14px;color:#ffdf39}
+/* 屋上の右はしの人は写さない（9話まで伏せる） */
+.roof .scene>img:first-child{transform:scale(1.4);transform-origin:0 62%}
+@media(max-width:800px){
+ #board,#underground{scroll-margin-top:44px}
+ header>a{white-space:nowrap}nav a{white-space:nowrap}
+ nav .yomu{font-size:14px;padding:4px 9px;border-width:2px}
+ .roof .scene>img:first-child{transform:none;object-position:48% center}
+}
+@media(max-width:430px){header>a{font-size:0}header img{width:32px;margin:0}}
+</style>
+<header><a href="#top"><img src="img/crown.webp" alt="">学園ダンジョン</a><nav><a href="#board">学園のうわさ</a><a href="#underground">地下へ↓</a><a class="yomu" href="https://kakuyomu.jp/works/11054822669875676178">カクヨムで読む</a></nav></header>
+<main id="top">
+<section class="stage">
+<button class="art" aria-label="本人をつつく"><img src="img/hiruma.webp" alt="玉座に丸まる晝間寛太"></button>
+<div class="copy"><div></div></div>
+<div class="name"></div><div class="zz"><sub><sub>Z</sub> Z</sub> Z</div>
+<div class="pop" role="status"></div>
+</section>
+<div class="roster"><div class="row"><strong>出てくる人<br><em>と、牛。</em> ▶</strong><div class="faces"></div></div></div>
+<section class="board" id="board"><h2>日本中の学園の下に、<br>ダンジョンがある。</h2>
+<div class="desk">
+<div class="notice"><img src="img/chair.webp" alt=""><h3>この椅子、空いてますか</h3>
+いちばん奥の赤い椅子に、<br>最初に座った生徒が<b>王</b>になります。<br>
+<button id="sit">ちょっと座る</button><div id="slip" role="status">※ ちょっとでも。</div></div>
+<div class="schools"><button id="lose"><img src="img/label.webp" alt=""><b>備品</b><span>貼る</span></button><h3>隣の学園に負けると？</h3>
+机も、黒板も、<strong style="color:#ffda67">あなたも。</strong><br>勝った学園の備品になります。
+<div id="tabs"><button class="school"><img src="img/peak.webp" alt="">白峰</button><button class="school"><img src="img/flower.webp" alt="">椿</button><button class="school"><img src="img/anchor.webp" alt="">海鳴</button><button class="school"><img src="img/moon.webp" alt="">宵待</button></div>
+<p id="rumor" role="status"></p>
+「番号のシール貼られて、学期末に棚卸しされるんだぞ！」
+</div></div></section>
+<section id="underground"><h2>静かな寝場所をさがして<br>↓</h2>
+<div class="floor roof"><div class="scene"><img src="img/roof.webp" alt=""></div><div class="sign"><h3>屋上</h3><p>誰かがほら貝の練習をしている。<br>これがまた下手だ。</p><button id="horn">耳をすます</button></div></div>
+<div class="floor hall"><div class="scene"><img src="img/hall.webp" alt=""><img class="bull" src="img/bull.webp" alt="斧を抱えた牛男"></div><div class="sign"><h3>曲がり角</h3><p id="cow" role="status">牛男とぶつかった。</p><button id="left">左によける</button><button id="right">右によける</button></div></div>
+<div class="floor throne"><div class="scene"><img src="img/throne.webp" alt=""></div><div class="sign"><h3>玉座の間</h3><p>赤い布張りの椅子がひとつ。<br>人の椅子なので、靴は脱いで下にそろえた。</p></div></div>
+<div class="floor abyss"><div class="scene"><img src="img/abyss.webp" alt=""></div><div class="sign"><h3>……その下？</h3><p>床が抜けて、大槌が落ちていった。底に着く音は、いつまでたっても聞こえてこなかった。</p></div></div>
+</section>
+<footer class="end">吸って、吐いて。<br>長く休んで、また、吸って。<p>俺よりよく寝ているやつが、この下にいる。</p>
+<img loading="lazy" src="img/gakuen.webp" alt="学園ダンジョン　玉座を囲む全員の集合絵">
+<p class="dai"><span>学園ダンジョンの王位ゆずります。</span><span>静かな昼寝場所ください。</span><small><span>～攻めてきた敵を寝かしつけたら、</span><span>寝返った～</span></small>作・魔王源</p><a href="#top">↑ 起きたか見に行く</a></footer>
+</main>
+<script>
+const $=s=>document.querySelector(s), people=[
+['hiruma','<ruby>晝間寛太<rt>ひるま かんた</rt></ruby>','落葉松学園の王','「朝は困る。寝てる」','弱点は朝。昼も寝ている。','起こす','昼も寝てる。'],
+['norizuki','<ruby>法月<rt>のりづき</rt></ruby>ヴェラ','風紀委員長','「どこで寝ていても、見つけて起こします」','その場で校則を作る。','見張りを頼む','先に寝た。'],
+['trude','トルデ・ハンマーシュタイン','白峰学園の大槌','「いまなら起きてるって聞いたんで、まっすぐ来たっす」','天井をぜんぶぶち抜いて来た。<br>まっすぐだ。','椅子をすすめる','椅子がふかふかで、もう眠い。'],
+['kohiruimaki','<ruby>小比類巻千尋<rt>こひるいまき ちひろ</rt></ruby>','三年の先輩','「そうだよお。全部うそだよお」','言うことは全部うそ、だそうです。','信じる','えっ。'],
+['tokichiro','<ruby>勅使河原藤吉郎<rt>てしがわら とうきちろう</rt></ruby>','晝間と同じ組','「寝ぐせのほうでございます！」','いつも強いほうの斜め後ろにいる。','敵が来た！','もう敵の斜め後ろにいる。'],
+['iwai','<ruby>祝長久<rt>いわい ながひさ</rt></ruby>','白峰学園の王','「都合はどうかな」','いい声で、明日の朝そちらを攻めたいと。','しっ','「君に、しっ、と言われるのは二度目だね」'],
+['aimono','四十物佐和','','「四十の物と書いて、あいもの、と読みます」','紅茶を一滴もこぼさない人。','一滴は？','一滴も。'],
+['makarena','マカレナ・オルティス','','声が大きくて、内緒話ができない。','玉座の間がまるごと海になっている学園の王。勝負に負けたことがない。','内緒話','できない。'],
+['ushiotoko','<ruby>牛男<rt>うしおとこ</rt></ruby>','ダンジョンの魔物','（太い鼻息）','道をゆずってくれる。','お先にどうぞ','腹をひっこめてくれた。']
+]
+let current=0,attempt=0
+const url=i=>'img/'+people[i][0]+'.webp'
+const faces=people.map(([key,name],i)=>{
+ const b=document.createElement('button')
+ b.style.backgroundImage='url('+url(i)+')'
+ b.style.backgroundSize=[165,165,166,172,137,155,170,170,157][i]+'%'
+ b.style.backgroundPosition=['36% 8%','24% 22%','3% 38%','65% 18%','43% 20%','68% 8%','5% 15%','32% 3%','24% 0'][i]
+ b.title=name.replace(/<rt>.*?<\/rt>|<.*?>/g,'')
+ b.setAttribute('aria-label',b.title)
+ b.onclick=()=>{show(i,true);if($('.stage').getBoundingClientRect().top< -54) $('.stage').scrollIntoView()}
+ $('.faces').append(b);return b
+})
+function show(i,detail){
+ $(".stage").classList.toggle("guest",i===6||i===7);current=i;attempt=0;$('.stage').classList.remove('asleep')
+ const [key,name,role,q,line,action]=people[i]
+ $('.stage').dataset.person=key
+ $('.art img').src=url(i);$('.art img').alt=faces[i].title
+ $('.name').innerHTML='<small>'+role+'</small>'+name
+ $('.zz').hidden=!!i
+ $('.pop').replaceChildren()
+ $('.copy').innerHTML='<div class="enter">'+(detail?'<div class="tag">'+(role||name)+'</div><div class="quote">'+q.replace('くて、内緒','くて、<br>内緒')+'</div><p>'+line+'</p>':'<div class="tag">ダンジョンのいちばん奥の<b>椅子</b>で</div><h1><span>寝てたら、</span><span>王になった。</span></h1><p>攻めてきたやつまで寝かしつけて、<br>なぜか、うちの子に。</p>')+'<button class="go">'+(detail?action:'王を起こす')+'</button></div>'
+ $('.go').onclick=act
+ faces.forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+}
+function buttonText(button,text){
+ button.textContent=text
+}
+function act(){
+ let msg=people[current][6],n=current
+ if(!current){
+ const steps=[[0,'「朝は困る。寝てる」','昼に起こす'],[0,'昼も寝てる。','風紀委員長を呼ぶ'],[1,'見張りが先に寝た。','大槌で起こす'],[2,'天井だけが抜けた。','牛男に頼む'],[8,'起こさないように通った。','もう自分が寝る'],[0,'おやすみなさい。','おはようございます']]
+ let label
+ ;[n,msg,label]=steps[attempt++%steps.length]
+ buttonText($('.go'),label)
+ $('.stage').classList.toggle('asleep',attempt%6===0);if(n===1)faces[1].classList.add('done')
+ }
+ if(current===1)faces[1].classList.add('done')
+ const p=$('.pop');p.innerHTML='<img alt="" src="'+url(n)+'">'+msg
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)p.animate([{scale:'.7'},{scale:1}],{duration:180})
+}
+$('.art').onclick=act
+show(0,false);document.querySelectorAll('[href="#top"]').forEach(a=>a.onclick=()=>show(0,false))
+$('#lose').onclick=e=>{
+ const stuck=e.currentTarget.classList.toggle('stuck')
+ e.currentTarget.querySelector('span').textContent=stuck?'はがす':'貼る'
+ if(stuck)$('#rumor').textContent='机。黒板。あなた。……三つ。'
+ else schools.find(x=>x.getAttribute('aria-pressed')==='true').click()
+}
+let seat=0
+$('#sit').onclick=()=>{
+ const steps=[['冠を貸す','「尻がのってたら、座ってんだよ！」<br>みかんくらいの金の冠が、頭にのった。'],['返してもらう','もう頭に戻ってきた。'],['ちょっと座る','「いけません。王位は、消しゴムのように貸し借りするものでは」']]
+ const [label,msg]=steps[seat++%3];buttonText($('#sit'),label);$('#slip').innerHTML=msg
+}
+const schools=[...document.querySelectorAll('.school')]
+schools.forEach((b,i)=>b.onclick=()=>{
+ schools.forEach(x=>x.setAttribute('aria-pressed',b===x))
+ $('#rumor').textContent=['落葉松のお隣、白峰。制服はばらばら。胸に貼った番号のシールはおそろい。','椿は白峰に負けた。もと椿の生徒が、いまは白峰で備品として紅茶をいれている。','海鳴の玉座の間には床がない。全部海。もめたら、なんでも浮き比べ。','宵待では昼に寝て、夜に起きる。夜に寝ると怒られる。'][i]
+})
+schools[0].click()
+let count=0,h=0
+$('#horn').onclick=e=>e.target.textContent=['ぷす。','……。','ぷへぇ。','耳をすます'][h++%4]
+for(const [id,side,x] of [['left','左',-39],['right','右',7]]){
+ $('#'+id).onclick=()=>{
+ const pass=++count%3===0
+ $('#cow').textContent=pass?'壁にぴったり。お腹までひっこめてくれた。':'牛男も'+side+'によけた。'
+ $('.bull').style.setProperty('--step',pass?'1':x<0?'-1':'.55')
+ }
+}
+</script>
+</html>
